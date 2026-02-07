@@ -1,0 +1,77 @@
+{
+  "name": "@forgedevstack/forge-form",
+  "version": "1.0.0",
+  "description": "Lightweight form management with built-in validation and DevTools for React, Vue, and Angular",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./react": {
+      "import": "./dist/react/index.mjs",
+      "require": "./dist/react/index.js",
+      "types": "./dist/react/index.d.ts"
+    },
+    "./devtools": {
+      "import": "./dist/devtools/index.mjs",
+      "require": "./dist/devtools/index.js",
+      "types": "./dist/devtools/index.d.ts"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "eslint src --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "demo": "npm run --prefix demo dev",
+    "demo:build": "npm run --prefix demo build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "vue",
+    "angular",
+    "form",
+    "validation",
+    "hooks",
+    "forge",
+    "devtools"
+  ],
+  "author": "ForgeDevStack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/forgedevstack/forge-form"
+  },
+  "bugs": {
+    "url": "https://github.com/yaghobieh/forge-query/issues"
+  },
+  "homepage": "https://forgedevstack.com/forge-form",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@forgedevstack/bear": "^1.0.6"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}
